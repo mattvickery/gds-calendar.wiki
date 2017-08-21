@@ -18,6 +18,4 @@ You can register callback functions with the LocalDateCalendar in order that not
 
 The fundamental aspect of a LocalDateCalendar is java.time.LocalDate. The LocalDateCalendar allows dates to be added, removed and queried in a number of ways.
 
-## Pipeline Features
-1. Query the LocalDateCalendar using a criteria API.
 
