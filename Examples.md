@@ -12,19 +12,19 @@ Get all dates that are Friday.
     calendar.query("select dates where dayOfWeek = friday");
 
 Get the first day of the month where the year is 2018 and the month is July.
-_calendar.query("select firstDateOfMonth where year = 2018 and month = july");_
+    calendar.query("select firstDateOfMonth where year = 2018 and month = july");
 
 Get the last day of the month where the year is 2018 and the month is July.
-_calendar.query("select lastDateOfMonth where year = 2018 and month = july");_
+    calendar.query("select lastDateOfMonth where year = 2018 and month = july");
 
 Get all dates in the year 2018.
-_calendar.query("select dates where year = 2018");_
+    calendar.query("select dates where year = 2018");
 
 Get July dates with year set to 2018.
-_calendar.query("select dates where year = 2018 and month = july");_
+    calendar.query("select dates where year = 2018 and month = july");
 
 Get the fifth date in the calendar with month set as July and year set as 2018.
-_calendar.query("select date where year = 2018 and month = july and numberOfDayInMonth = 5");_
+    calendar.query("select date where year = 2018 and month = july and numberOfDayInMonth = 5");
 
 ### Spring Converters
 ### Listener Use
