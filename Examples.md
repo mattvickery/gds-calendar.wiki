@@ -12,7 +12,31 @@ Alternatively, you can create a calendar automatically by specifying a text file
     2017-08-28
     2017-12-24,2017-12-25
     
-Be sure to include the ConverterConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the holidays.csv file.
+Be sure to include the CalendarConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the holidays.csv file.
+
+    @RunWith(SpringJUnit4ClassRunner.class)
+    @ContextConfiguration(classes = {CalendarConfiguration.class})
+    public class ExampleCalendarFromCsvFile {
+    
+        @Autowired
+        private LocalDateCalendar calendar;
+    
+        @BeforeClass
+        public static void beforeClass() throws Exception {
+            setProperty(ConverterConfiguration.CALENDAR_LOCATION, new ClassPathResource("dates").getURL().getPath());
+        }
+    
+        @AfterClass
+        public static void afterClass() throws Exception {
+            clearProperty(ConverterConfiguration.CALENDAR_LOCATION);
+        }
+    
+        @Test
+        public void findDate() {
+            assertThat(calendar.getEndDate(), is(LocalDate.of(2017,12,30)));
+            assertThat(calendar.getAllDates().size(), is(5));
+        }
+    }
 
 ### Adding Dates
 It's usual practice to create a calendar with the dates that you need, but should you need to add date you can do so using the _add()_ method.
