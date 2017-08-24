@@ -40,6 +40,8 @@ Be sure to include the CalendarConfiguration.class Spring configuration class in
         }
     }
 
+Note:- _In this example a classpath resource is used to specify the directory location - for portability purposes. Instead you can use an external property or a literal directory name._
+
 ### Adding Dates
 It's usual practice to create a calendar with the dates that you need, but should you need to add date you can do so using the _add()_ method.
 
