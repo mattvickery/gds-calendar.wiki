@@ -58,8 +58,11 @@ Removing dates is trivial, use:
 ### Removing WeekDays
 
 It may be use to remove dates based on the name of the weekday, for example, to remove all weekend days from the calendar you can invoke:
+
     calendar.remove(DayOfWeek.SATURDAY).remove(DayOfWeek.SUNDAY);
+
 or use the shortcut method:
+
     calendar.removeWeekendDays();
 
 ### Querying the Calendar
