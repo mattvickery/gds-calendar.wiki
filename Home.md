@@ -3,7 +3,7 @@
 GDS Calendar is a Java source calendar based on the use of a collection of JDK java.time.LocalDate objects.
 
 ## Supports
-1. Easily configuration for a set of stored LocalDate objects.
+1. Easily configurable set of stored LocalDate objects.
 2. Support for Spring converter objects Converter<String, LocalDate> and Converter<String, LocalDateCalendar> so LocalDate and LocalDateCalendar objects can be created from strings in properties files.
 3. Add and remove LocalDate objects from the calendar.
 4. Remove days of the week (not dates) from the calendar.
