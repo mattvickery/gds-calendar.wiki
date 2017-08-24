@@ -1,5 +1,7 @@
 ### Calendar Creation
-Creating a calendar for use in Java applications is simple. You can create a calendar object by specifying a constructor with arguments representing the end date and duration of the calendar.
+Creating a calendar for use in a Java application is simple - the class is named LocalDateCalendar. 
+
+You can create a calendar object directly by specifying a constructor with arguments representing the end date and duration of the calendar.
 
     private final LocalDate endDate = LocalDate.of(2017, 7, 1);
     private final int duration = 365;
