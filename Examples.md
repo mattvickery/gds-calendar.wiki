@@ -45,12 +45,23 @@ An example test class showing usage:
 Note:- _In this example a classpath resource is used to specify the directory location - for portability purposes. Instead you can use an external property or a literal directory name._
 
 ### Adding Dates
-It's usual practice to create a calendar with the dates that you need, but should you need to add date you can do so using the _add()_ method.
+It's usual practice to create a calendar with the dates that you need, but should you need to add dates you can do so using the _add()_ method.
 
     calendar.add(targetDate);
 
 ### Removing Dates
+
+Removing dates is trivial, use:
+
+    calendar.remove(targetDate);
+
 ### Removing WeekDays
+
+It may be use to remove dates based on the name of the weekday, for example, to remove all weekend days from the calendar you can invoke:
+    calendar.remove(DayOfWeek.SATURDAY).remove(DayOfWeek.SUNDAY);
+or use the shortcut method:
+    calendar.removeWeekendDays();
+
 ### Querying the Calendar
 
 Get all dates that are Friday.
