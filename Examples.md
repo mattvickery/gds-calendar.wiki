@@ -1,7 +1,7 @@
 ### Calendar Creation
-private final LocalDate endDate = LocalDate.of(2017, 7, 1);
-private final int duration = 365;
-private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
+    private final LocalDate endDate = LocalDate.of(2017, 7, 1);
+    private final int duration = 365;
+    private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
 
 ### Adding Dates
 ### Removing Dates
@@ -9,7 +9,7 @@ private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, durati
 ### Querying the Calendar
 
 Get all dates that are Friday.
-_calendar.query("select dates where dayOfWeek = friday");_
+    calendar.query("select dates where dayOfWeek = friday");
 
 Get the first day of the month where the year is 2018 and the month is July.
 _calendar.query("select firstDateOfMonth where year = 2018 and month = july");_
