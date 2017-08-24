@@ -1,7 +1,18 @@
 ### Calendar Creation
+Creating a calendar for use in Java applications is simple. You can create a calendar object by specifying a constructor with arguments representing the end date and duration of the calendar.
+
     private final LocalDate endDate = LocalDate.of(2017, 7, 1);
     private final int duration = 365;
     private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
+
+Alternatively, you can create a calendar automatically by specifying a dates text file and then using the LocalDateCalendar that's automatically created for you by the Spring Converters. For example, create the following file:
+
+    holidays.csv
+    2017-05-01, 2017-05-28
+    2017-08-28
+    2017-12-24,2017-12-25
+    
+Be sure to include the ConverterConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the holidays.csv file.
 
 ### Adding Dates
 It's usual practice to create a calendar with the dates that you need, but should you need to add date you can do so using the _add()_ method.
