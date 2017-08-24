@@ -7,9 +7,9 @@ You can create a calendar object directly by specifying a constructor with argum
     private final int duration = 365;
     private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
 
-Alternatively, you can create a calendar automatically by specifying a text file containing dates and then using the LocalDateCalendar that's automatically created for you by the Spring Converters. For example, create the following file:
+Alternatively, you can create a calendar automatically by specifying a text file containing dates and then using the LocalDateCalendar that's automatically created for you by the Spring Converters. For example, create the following file in the _dates_ directory:
 
-    calendar-dates.csv
+    dates/calendar-dates.csv
     2017-05-01, 2017-05-28
     2017-08-28
     2017-12-24,2017-12-25
