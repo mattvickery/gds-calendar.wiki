@@ -1,5 +1,5 @@
 ### Calendar Creation
-Creating a calendar for use in a Java application is simple - the class is named LocalDateCalendar. 
+Creating a calendar for use in a Java application is simple - the class to use is named LocalDateCalendar. 
 
 You can create a calendar object directly by specifying a constructor with arguments representing the end date and duration of the calendar.
 
