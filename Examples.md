@@ -4,6 +4,10 @@
     private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
 
 ### Adding Dates
+It's usual practice to create a calendar with the dates that you need, but should you need to add date you can do so using the _add()_ method.
+
+    calendar.add(targetDate);
+
 ### Removing Dates
 ### Removing WeekDays
 ### Querying the Calendar
