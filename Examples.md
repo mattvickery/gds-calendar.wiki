@@ -7,7 +7,7 @@ Creating a calendar for use in Java applications is simple. You can create a cal
 
 Alternatively, you can create a calendar automatically by specifying a text file containing dates and then using the LocalDateCalendar that's automatically created for you by the Spring Converters. For example, create the following file:
 
-    holidays.csv
+    calendar-dates.csv
     2017-05-01, 2017-05-28
     2017-08-28
     2017-12-24,2017-12-25
