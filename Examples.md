@@ -55,7 +55,7 @@ Removing dates is trivial, use:
 
     calendar.remove(targetDate);
 
-### Removing WeekDays
+### Removing DaysOfWeek
 
 It may be use to remove dates based on the name of the weekday, for example, to remove all weekend days from the calendar you can invoke:
 
