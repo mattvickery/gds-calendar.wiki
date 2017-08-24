@@ -1,4 +1,8 @@
-###  Calendar Creation
+### Calendar Creation
+private final LocalDate endDate = LocalDate.of(2017, 7, 1);
+private final int duration = 365;
+private final LocalDateCalendar calendar = new LocalDateCalendar(endDate, duration);
+
 ### Adding Dates
 ### Removing Dates
 ### Removing WeekDays
