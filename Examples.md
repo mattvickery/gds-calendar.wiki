@@ -12,7 +12,7 @@ Alternatively, you can create a calendar automatically by specifying a text file
     2017-08-28
     2017-12-24,2017-12-25
     
-Be sure to include the CalendarConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the calendar-dates.csv file in the directory you specify as a value for _calendarLocation_.
+Be sure to include the CalendarConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the calendar-dates.csv file in the directory you specify as a value for _calendarFileLocation_.
 
     @RunWith(SpringJUnit4ClassRunner.class)
     @ContextConfiguration(classes = {CalendarConfiguration.class})
@@ -23,12 +23,12 @@ Be sure to include the CalendarConfiguration.class Spring configuration class in
     
         @BeforeClass
         public static void beforeClass() throws Exception {
-            setProperty("calendarLocation", new ClassPathResource("dates").getURL().getPath());
+            setProperty("calendarFileLocation", new ClassPathResource("dates").getURL().getPath());
         }
     
         @AfterClass
         public static void afterClass() throws Exception {
-            clearProperty("calendarLocation");
+            clearProperty("calendarFileLocation");
         }
     
         @Test
