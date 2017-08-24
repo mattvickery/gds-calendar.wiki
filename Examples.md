@@ -16,6 +16,8 @@ Alternatively, you can create a calendar automatically by specifying a text file
     
 Be sure to include the CalendarConfiguration.class Spring configuration class in your container setup. Once this is done you will be able to @Autowire or @Inject a LocalDateCalendar instance that includes the dates specified in the calendar-dates.csv file in the directory you specify as a value for _calendarFileLocation_.
 
+An example test class showing usage:
+
     @RunWith(SpringJUnit4ClassRunner.class)
     @ContextConfiguration(classes = {CalendarConfiguration.class})
     public class ExampleCalendarFromCsvFile {
