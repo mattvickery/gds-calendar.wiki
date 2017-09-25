@@ -1,6 +1,6 @@
 # Welcome to the gds-calendar wiki!
 
-GDS Calendar is an open source Java based calendar based on the use of a collection of JDK java.time.LocalDate objects.
+The gds-calendar component is an open source Java based calendar based on the use of a collection of JDK java.time.LocalDate objects.
 
 ## Supports
 1. Simple creation of calendars using a Java API as well as automatic creation through property files.
