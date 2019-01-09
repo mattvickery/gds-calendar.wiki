@@ -1,4 +1,4 @@
-
+# General Notes
 
 ## Deployment
 1. The calendar must be able to be distributed as a jar file in order that it can be configured and used in a closed environment, i.e. a simple single class application.
