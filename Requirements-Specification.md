@@ -2,7 +2,7 @@
 
 ## Deployment
 1. The calendar must be able to be distributed as a jar file in order that it can be configured and used in a closed environment, i.e. a simple single class application.
-2. The calendar service must be deployable in a cloud environment and must undergo configuration from external sources only.
+2. The calendar service must be deployable in a cloud environment and must undergo configuration from external sources only. Configuration sources may be: csv files, database or external service.
 
 ## Query Language
 1. A query language will be created that allows lexical analysis and parsing of various type of query.
